@@ -2,6 +2,7 @@ import { useConnection, useWallet } from "@solana/wallet-adapter-react";
 import { useEffect, useState } from "react";
 import { LAMPORTS_PER_SOL } from "@solana/web3.js";
 
+
 const WalletInfo = () => {
   const { publicKey } = useWallet();
   const { connection } = useConnection();
